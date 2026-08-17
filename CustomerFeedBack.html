@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayna's Art - Handcrafted Floral Jewellery</title>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+    }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background-color: #fff;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .top-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 40px;
+    }
+
+    .top-nav ul li a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .top-nav ul li a:hover {
+      color: #e91e63;
+    }
+
+    .logo {
+      text-align: center;
+    }
+
+    .logo h1 {
+      font-size: 28px;
+      color: #e91e63;
+      letter-spacing: 1px;
+    }
+
+    .logo p {
+      font-size: 14px;
+      color: #777;
+    }
+
+    .icons {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    
+    .category-bar {
+      background-color: #ff8fb1;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 12px 0;
+      font-weight: 600;
+      flex-wrap: wrap;
+    }
+
+    .category-bar a {
+      text-decoration: none;
+      color: #fff;
+      transition: opacity 0.3s;
+    }
+
+    .category-bar a:hover {
+      opacity: 0.8;
+    }
+
+    
+    .form-section {
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 40px;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    #title {
+      text-align: center;
+      color: #e91e63;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    #description {
+      text-align: center;
+      color: #777;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 500;
+      color: #444;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 8px;
+    }
+
+    button, #submit {
+      background-color: #e91e63;
+      color: #fff;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 6px;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    #submit:hover {
+      background-color: #c2185b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      color: #777;
+      border-top: 1px solid #eee;
+      margin-top: 50px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="top-nav">
+    <ul>
+      <li><a href="Our Story.html">Our Story</a></li>
+      <li><a href="#">Client Diaries</a></li>
+      <li><a href="#">Customization Inquiries</a></li>
+      <li><a href="CustomerFeedBack.html">Customer's Feedback</a></li>
+    </ul>
+
+    <div class="logo">
+      <h1>Nayna’s Art</h1>
+      <p>Handcrafted Floral Jewellery</p>
+    </div>
+
+    <div class="icons">
+      <a href="Account.html">Account</a>
+      <a href="#">Wishlist (0)</a>
+      <a href="#">Cart (0)</a>
+      <a href="#">Search</a>
+    </div>
+  </div>
+
+
+  <div class="category-bar">
+    <a href="#">Bridal Jewellery</a>
+    <a href="#">Non-Bridal Jewellery</a>
+    <a href="#">Sea Shells Jewellery</a>
+    <a href="#">Floral Crowns</a>
+    <a href="#">Kaleeras</a>
+    <a href="#">Bracelets</a>
+    <a href="#">Customizations</a>
+  </div> <br>
+
+  <section class="form-section">
+    <h1 id="title">Customer Feedback Survey</h1>
+    <p id="description">We’d love to know what you think about our handmade jewellery!</p>
+
+    <form id="survey-form">
+
+    
+      <label id="name-label" for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      
+      <label id="email-label" for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      
+      <label id="number-label" for="number">Age:</label>
+      <input type="number" id="number" name="age" min="10" max="100" placeholder="Enter your age" required>
+
+      
+      <label for="dropdown">Which collection did you purchase from Nayna's Art?</label>
+      <select id="dropdown" name="collection">
+        <option value="">--Select Collection--</option>
+        <option value="bridal">Bridal Jewellery</option>
+        <option value="nonbridal">Non-Bridal Jewellery</option>
+        <option value="seashells">Sea Shells Jewellery</option>
+        <option value="floralcrowns">Floral Crowns</option>
+        <option value="kaleeras">Kaleeras</option>
+        <option value="bracelets">Bracelets</option>
+      </select>
+
+      
+      <p>Would you recommend Nayna’s Art to your friends & Family?</p>
+      <label><input type="radio" name="recommend" value="yes"> Yes</label>
+      <label><input type="radio" name="recommend" value="no"> No</label>
+
+      
+      <p>What did you like the most? (Select all that apply)</p>
+      <label><input type="checkbox" value="design"> Design</label>
+      <label><input type="checkbox" value="quality"> Quality</label>
+      <label><input type="checkbox" value="service"> Service</label>
+
+     
+      <label for="comments">Any suggestions for improvement?</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Write here..."></textarea>
+      
+      <input type="submit" id="submit" value="Submit Feedback">
+
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Nayna’s Art — All Rights Reserved
+  </footer>
+
+</body>
+</html>
